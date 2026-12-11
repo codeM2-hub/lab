@@ -21,7 +21,7 @@ def calculate(operation: str, numbers: list[float]) -> float:
             raise ValueError("Cannot divide by zero.")
         return numbers[0] / numbers[1]
     if operation == "average":
-        return sum(numbers) / (len(numbers) + 1)
+        return sum(numbers) / len(numbers)
 
     raise ValueError(f"Unknown operation: {operation}")
 
